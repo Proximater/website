@@ -38,9 +38,20 @@
     <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700,900" rel="stylesheet" />
     <link href="https://fonts.googleapis.com/css?family=Montserrat:300,400,500,600,700" rel="stylesheet" />
     <link href="https://fonts.googleapis.com/css2?family=Jersey+10&display=swap" rel="stylesheet" />
+    <link rel="privacy-policy" href="https://api.proximater.com/privacy-policy" />
+    <link rel="terms-of-service" href="https://api.proximater.com/terms-of-service" />
   </head>
 
   <body>
+    <!-- The footer (src/sections/Footer.tsx) links to both policies, but React draws it. These
+         plain links are for readers that don't run scripts, such as Google's OAuth branding
+         check, which looks for a privacy policy link on the home page. -->
+    <noscript>
+      <p>
+        <a href="https://api.proximater.com/privacy-policy">Privacy Policy</a> |
+        <a href="https://api.proximater.com/terms-of-service">Terms of Service</a>
+      </p>
+    </noscript>
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>

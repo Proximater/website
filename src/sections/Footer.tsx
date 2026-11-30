@@ -5,6 +5,7 @@ import { RichText } from "../components/RichText";
 import { StoreBadgesStacked } from "../components/StoreBadges";
 
 const PRIVACY_POLICY_URL = "https://api.proximater.com/privacy-policy";
+const TERMS_URL = "https://api.proximater.com/terms-of-service";
 
 /** Site map links jump straight to their section (only header links glide). */
 const SITE_MAP: { href: string; label: ParseKeys; nowrap?: boolean }[] = [
@@ -65,6 +66,10 @@ export function Footer() {
                     <span>&copy; 2025 Proximater LTD</span>. {t("footer.registered")} |{" "}
                     <a href={PRIVACY_POLICY_URL} target="_blank">
                       {t("footer.privacy")}
+                    </a>
+                    {" | "}
+                    <a href={TERMS_URL} target="_blank">
+                      {t("footer.terms")}
                     </a>
                   </p>
                 </div>
