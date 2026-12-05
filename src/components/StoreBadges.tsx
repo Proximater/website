@@ -1,9 +1,12 @@
 // App Store and Google Play badges (hero, pricing card and footer).
 //
-// Which version the page shows is chosen by the import below:
-//   ./StoreBadgesLive    - the app is in the stores: badges link to the listings
-//   ./StoreBadgesNotLive - the app is out of the stores: same badges, no links
-import { AppStoreBadge, GooglePlayBadge } from "./StoreBadgesNotLive";
+// Which version of each badge the page shows is chosen by the imports below:
+//   ./StoreBadgesLive    - the app is in that store: the badge links to the listing
+//   ./StoreBadgesNotLive - the app is out of that store: the same badge, no link
+// The App Store has the app. Google Play doesn't yet: the new developer account has no
+// listing, so the Play link would 404. Switch GooglePlayBadge once the listing is public.
+import { AppStoreBadge } from "./StoreBadgesLive";
+import { GooglePlayBadge } from "./StoreBadgesNotLive";
 
 export type BadgeProps = { imgClass?: string; trailingSpace?: boolean };
 
