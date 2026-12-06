@@ -1,0 +1,229 @@
+{
+  "meta": {
+    "title": "Proximater - Real-Time na App sa Pagtuklas ng Lugar | Live na Broadcast ng Negosyo",
+    "description": "Real-time na app sa pagtuklas ng lugar kung saan agad maibo-broadcast ng mga negosyo ang kanilang presensya. Walang mabagal na pag-apruba gaya ng sa Google Maps. Alamin kung ano talaga ang nangyayari sa paligid mo ngayon mismo.",
+    "keywords": "real-time na mapa, live na lokasyon, mabilis na pagtuklas, broadcast ng negosyo, lokal na event, kainan sa malapit, bukas ngayon, location app, proximater, live na mapa, real-time na pagtuklas",
+    "ogTitle": "Proximater | Nagbabago ang lungsod mo ngayon. Ang mapa mo, hindi.",
+    "ogDescription": "Ang YouTube ng mga location service. I-broadcast ang presensya ng negosyo mo nang real-time habang pinapahirapan ka pa ng Google Maps. Available na ngayon sa iOS at Android."
+  },
+  "preloader": {
+    "waitIsOver": "TAPOS NA ANG PAGHIHINTAY"
+  },
+  "lightbox": {
+    "loading": "Naglo-load...",
+    "close": "Isara (Esc)"
+  },
+  "lang": {
+    "label": "Wika"
+  },
+  "store": {
+    "appStoreLabel": "I-download ang Proximater sa App Store",
+    "appStoreAlt": "I-download sa App Store",
+    "googlePlayLabel": "Kunin ang Proximater sa Google Play",
+    "googlePlayAlt": "Kunin ito sa Google Play"
+  },
+  "nav": {
+    "toggle": "Buksan o isara ang menu",
+    "about": "Tungkol",
+    "aboutProximater": "Tungkol sa Proximater",
+    "proximaterFeatures": "Mga Feature ng Proximater",
+    "whyProximater": "Bakit Proximater",
+    "feedback": "Feedback Mula sa Totoong Mundo",
+    "technology": "Teknolohiyang Naihatid",
+    "faqs": "Mga FAQ",
+    "features": "Mga Feature",
+    "business": "Negosyo",
+    "social": "Social",
+    "forBusiness": "Proximater para sa Negosyo"
+  },
+  "hero": {
+    "title": "Narito na,<br/><red>para sa ngayon</red>",
+    "subtitle": "Nagbabago ang lungsod mo ngayon.<br/>Ang mapa mo, hindi.",
+    "intro": "Buksan ito. Makita agad ang nasa malapit. Mag-navigate papunta roon. Ganoon lang kadali.",
+    "availability": "Gumagana sa iOS at Android. Inilunsad noong Oktubre 2025. Available na ngayon sa <strong>UK, USA, Taiwan, Thailand</strong> at <strong>Pilipinas</strong>",
+    "video": "Panoorin ang Proximater na tumatakbo sa totoong device..."
+  },
+  "features": {
+    "title": "Live ang lahat ng aming broadcast,<br/><red>sinadya namin iyon</red>",
+    "intro": "Libre at madaling gamitin ang Proximater app. Inilalagay nito sa iyong palad ang makapangyarihang mga feature ng lokasyon, habang lagi mong nakikita at kontrolado ang iyong privacy.",
+    "broadcast": {
+      "title": "Broadcast",
+      "text": "Ibahagi ang iyong lokasyon nang may advanced na seguridad at kontrol para mas makita ka o ang iyong negosyo, gamit ang mga broadcast na may takdang oras."
+    },
+    "explore": {
+      "title": "Tuklasin",
+      "text": "Mabilis at madaling makita kung ano ang nangyayari sa paligid mo, at panatag kang bagong gawa lang ang nilalamang nakikita mo."
+    },
+    "connect": {
+      "title": "Kumonekta",
+      "text": "Gumawa ng pampubliko o pribadong broadcast na madaling makokonektahan, maibabahagi, o mapupuntahan."
+    },
+    "realContent": "May mga feature ang Proximater na tumitiyak na totoo at napapanahon ang nilalaman sa platform.",
+    "crossPlatform": "Gumagana sa iba't ibang platform, dito mismo, ngayon mismo, sa iOS at Android"
+  },
+  "screens": {
+    "title": "Ang lakas ng lokasyon, abot-kamay mo",
+    "intro": "Ginawa para sa sandaling kinaroroonan mo. Bawat feature ay dinisenyo para sa live na pagtuklas - mula sa mga instant na broadcast na kusang nag-e-expire, hanggang sa navigation na umaangkop sa real-time na kalagayan. Walang lumang data. Walang nasasayang na oras. Ang talagang nangyayari lang sa paligid mo, ngayon mismo.",
+    "pickUp": "Damputin",
+    "play": {
+      "subtitle": "at Gamitin",
+      "caption": "Buksan lang ang app para makita ang nasa malapit!"
+    },
+    "go": {
+      "subtitle": "at Tumulak",
+      "caption": "Makarating sa iyong destinasyon<br/><em><strong>sa isang pindot</strong></em>"
+    },
+    "arrive": {
+      "title": "Dumating",
+      "caption": "Nang nakangiti"
+    },
+    "publish": {
+      "subtitle": "at I-publish",
+      "step1": "Piliin ang uri ng broadcast",
+      "step2": "Ayusin ang mga opsyon ng iyong live na broadcast",
+      "step3": "Kapag kuntento ka na...",
+      "step4": "Mahanap ng mga tao sa malapit"
+    },
+    "control": {
+      "title": "I-publish",
+      "subtitle": "Kontrol",
+      "caption": "Madaling magbago at magbahagi"
+    },
+    "engagement": {
+      "title": "Suriin",
+      "subtitle": "Engagement",
+      "caption": "Gamit ang mga sukatang madaling makita"
+    },
+    "share": {
+      "title": "Ibahagi",
+      "subtitle": "Nang madali",
+      "caption": "Ipalaganap ito"
+    },
+    "navigate": {
+      "title": "Mag-navigate",
+      "subtitle": "Nang walang abala",
+      "caption": "Papunta sa pampubliko o pribadong broadcast"
+    },
+    "travelModes": {
+      "title": "Mag-navigate",
+      "subtitle": "Nang madali",
+      "caption": "Magpalit ng paraan ng pagbiyahe sa loob ng ilang segundo"
+    },
+    "privacy": {
+      "title": "Ang Privacy Mo",
+      "subtitle": "Sa paraang gusto mo.",
+      "caption": "Madaling pamahalaan ang iyong privacy"
+    }
+  },
+  "why": {
+    "title": "<red>Bakit</red> Proximater?",
+    "intro": "Gamitin ang Proximater para tuklasin ang nasa paligid mo, at makasigurong totoo ang nakikita mo.",
+    "points": {
+      "live": "Ang nakikita mo sa Proximater ay <red>live</red>",
+      "realTime": "Tuklasin ang nasa paligid mo <red>nang real-time</red>",
+      "secure": "Ito ay <strong>ligtas</strong> - sa bawat hakbang, pinoprotektahan ng Proximater ang iyong privacy.",
+      "noNoise": "<strong>Walang ingay</strong>  - hindi kami magpapakita ng ads o mang-iistorbo sa iyo.",
+      "free": "Ito ay <strong>libreng gamitin</strong> - libreng gamitin ang lahat ng feature ng Proximater."
+    },
+    "keptLive": "Hindi tulad ng ibang location o map app na maaaring may lumang impormasyon, ang nilalaman sa Proximater ay kailangang 'panatilihing live' <strong>ng may-ari.</strong>"
+  },
+  "business": {
+    "title": "Proximater para sa Negosyo",
+    "pitch": "Naaalala mo ba noong ginawang content creator ng YouTube ang sinumang may camera? Ganoon din ang ginagawa namin para sa mga location service. Habang pinapahirapan ng Google Maps ang mga negosyo sa pag-update ng kanilang listing at inihahatid ng Just Eat ang iyong hapunan, hinahayaan ng Proximater ang bawat negosyo na i-broadcast ang kanilang presensya nang real-time.",
+    "idea": "<strong>Simple lang ang ideya:</strong> mag-broadcast sa sandaling buksan mo ang iyong pinto. Dumadaan ngayon mismo ang iyong mga customer - ipaalam sa kanila na nandiyan ka.",
+    "audience": "Mga independiyenteng tindahan, pop-up shop, puwesto sa palengke, food truck, mobile service - kung bukas ka ngayon, agad kang matutuklasan ng mga tao sa malapit.",
+    "plan": {
+      "name": "Mobile App",
+      "available": "Available na ngayon sa app store!",
+      "unlimited": "Walang limitasyong libreng broadcast",
+      "promotions": "Mag-alok ng promo sa pagdating",
+      "audience": "Maabot ang mas maraming tao sa inyong lugar",
+      "price": "Libre"
+    }
+  },
+  "social": {
+    "title": "Isang Solusyong Panlipunan",
+    "subtitle": "Pagsasamahin ng Proximater ang mga taong magkakalapit.",
+    "text": "Naisip mo na ba na tiyak may taong pwedeng makilala, o may nag-aalok ng serbisyo sa malapit na hindi mo makikita sa karaniwan mong map app dahil pansamantala lang ito? Diyan pumapasok ang Proximater.<br/><br/>Bilang social user o negosyo, madali kang makagagawa ng broadcast, o gamitin ang Proximater para makita ang nasa paligid. <br/><br/>Para sa lahat ang Proximater, dito at ngayon. <br/><br/>Para protektahan ang iyong privacy, ang tinatayang lokasyon mo lang ang ipinapakita sa mga resulta ng paghahanap para sa mga social broadcast. Maaari mong ibahagi ang eksaktong lokasyon mo kapag may humiling.",
+    "comingSoon": "Mga social broadcast, <strong>malapit na!</strong>"
+  },
+  "reviews": {
+    "title": "Feedback sa MVP",
+    "intro": "<strong>Noong 2024, dinala namin ang aming MVP sa mga kalye ng London para subukan ito kasama ang mga totoong lokal na negosyo.</strong><br/><br/>Nasa ibaba ang totoong komento ng mga may-ari ng independiyenteng negosyo na sumubok sa Proximater bago ito inilunsad. Iyon ay noon. <strong>Ito ay ngayon.</strong> Inilunsad na ang Proximater at available na sa iOS at Android. Para mas makita ka, mag-download at mag-broadcast ngayon!",
+    "giftShop": {
+      "title": "Walang ingay, walang pag-aalinlangan!",
+      "quote": "\"May pumunta rito noong isang araw mula sa Nextdoor app. Nag-sign up ako at nag-post, pero nalunod ang post ko sa walang kaugnayang usapan, at pagkatapos noon ay binaha ako ng ingay. Halos wala itong naitulong sa negosyo ko.<br/><br/>Mukhang madaling gamitin ang Proximater, at walang ingay. Susubukan ko ito kapag inilunsad na. Para sa akin, walang pag-aalinlangan.\"",
+      "author": "Independiyenteng Gift Shop"
+    },
+    "frenchToast": {
+      "title": "Gusto ko ang promotion feature",
+      "quote": "\"Oo, gagamitin ko ito.<br/><br/>Gusto ko kung gaano kadaling magdagdag o mag-alis ng promotion.\""
+    },
+    "kori": {
+      "title": "Gusto ko ang geofence feature",
+      "quote": "Habang ipinapakita ang isang broadcast na natatapos kapag umalis ang user sa kanyang lokasyon...<br/><br/>\"Ibig sabihin, kusang matatanggal ang broadcast ko kapag umalis ako sa shop? Napakagandang ideya niyan.\""
+    },
+    "pradThai": {
+      "title": "Mukha talaga itong propesyonal",
+      "quote": "\"Ano, iyon na iyon? Ang dali naman\" - pagkatapos naming ipakita ang pagdagdag ng broadcast.<br/><br/>\"Gusto ko ang disenyo, mukha talagang propesyonal.\""
+    },
+    "lionVibes": {
+      "title": "Ang dali, at mukhang propesyonal ang broadcast",
+      "quote": "Nagulat ang may-ari ng shop kung gaano kadaling gumawa ng broadcast sa loob ng wala pang isang minuto, at sinabi rin nilang mukhang propesyonal ang kanilang listing."
+    }
+  },
+  "tech": {
+    "title": "Teknolohiyang Naihatid",
+    "usability": {
+      "title": "Usability ang inuuna",
+      "text": "Gumawa ng broadcast sa loob ng wala pang isang minuto<br/>Buksan ito, makita agad ang nasa malapit, i-tap para mag-navigate - walang komplikasyon, walang ingay<br/>Buong integrated na satellite navigation - na kasingdaling gamitin ng Maps at Waze"
+    },
+    "security": {
+      "title": "Seguridad at privacy",
+      "text": "Ligtas na SSL encryption para sa lahat ng data habang ipinapadala<br/>Detalyadong kontrol sa privacy sa bawat interaksyon<br/>Walang ibinebentang data, ginagamit lang ang tracking para sa mga pribadong broadcast, walang ads"
+    },
+    "realTime": {
+      "title": "Real-time na imprastraktura",
+      "text": "Live na beripikasyon ng broadcast para matiyak na totoo ito<br/>Real-time na pag-sync sa iba't ibang platform<br/>Kusang nag-e-expire na nilalaman kaya laging napapanahon"
+    }
+  },
+  "faq": {
+    "title": "Mga FAQ tungkol sa Proximater",
+    "broadcast": {
+      "question": "Ano ang broadcast?",
+      "answer": "Ang broadcast ay parang listing ng negosyo (o social listing) na may isang larawang kinuha mismo mula sa iyong camera, hanggang 5 tag para ilarawan ito, at ang iyong lokasyon. Hanggang 10 oras lang ang haba ng isang broadcast para manatiling sariwa ang impormasyon. Inilalagay ang iyong lokasyon sa mapa, at ipinapakita ito bilang card sa listahan kapag binuksan ng mga user ang app para makita ang nasa malapit."
+    },
+    "account": {
+      "question": "Paano ako gagawa ng user account",
+      "answer": "Libreng gamitin ang Proximater kaya hindi mo kailangan ng user account para makita ang nasa paligid mo! <br/><br/>Kung gusto mong gumawa ng broadcast o mag-navigate, kailangan mong mag-sign in gamit ang iyong Apple o Google account, o gumawa ng user account gamit ang iyong email address."
+    },
+    "dataSecurity": {
+      "question": "Paano ninyo pinoprotektahan ang aking sensitibong data?",
+      "answer": "Binuo ang Proximater mula sa simula batay sa pinakamahuhusay na kasanayan sa information security para sa mga mobile app. Nagawa namin ito dahil sa maraming taon ng karanasan ng aming team sa paggawa ng mga mobile app para sa malalaking kumpanya at kilalang consumer brand.<br/><br/>Habang nagsusumikap kami para sa ISO-27001 certification, patuloy kaming nakatuon sa pamamahala at pagpapanatili ng seguridad."
+    },
+    "download": {
+      "question": "Paano ko mada-download ang Proximater?",
+      "answer": "Maaari mo nang i-download ang Proximater mula sa Apple App Store at Google Play Store. Makikita ang mga download link sa ibaba ng pahina."
+    },
+    "privacy": {
+      "question": "Paano pinoprotektahan ng Proximater ang aking privacy?",
+      "answer": "Maaari mong gamitin ang Proximater para ibahagi ang iyong lokasyon. Bukod sa pinakamahigpit na pahintulot sa antas ng operating system, dahil sa malinaw na mensahe at mga built-in na feature, lagi mong alam ang kalagayan ng iyong privacy."
+    },
+    "responsibility": {
+      "question": "Paano nagiging responsable sa lipunan ang Proximater?",
+      "contentTitle": "Hindi angkop na nilalaman",
+      "contentText": "Ayaw naming lumabas sa Proximater ang nilalamang maaaring ituring na nakakasakit o hindi angkop para sa mga menor de edad.<br/><br/>Para matugunan ito mula pa sa paglulunsad, gumagamit kami ng makapangyarihang AI mula sa OpenAI at AWS, na mahusay na humaharang sa hindi angkop na nilalaman.",
+      "environmentTitle": "Ang kalikasan",
+      "environmentText": "Determinado kaming humanap ng kongkretong solusyon gamit ang pinakabagong teknolohiya para suportahan ang biodiversity at ang kalikasan. Sana ay makatulong ang Proximater dito."
+    }
+  },
+  "footer": {
+    "tagline": "Live na pagtuklas ng lokasyon. Sa wakas.",
+    "about": "Sa pamamagitan ng kumpletong hanay ng mga cross-platform na tool, mas napapadali ng Proximater ang pakikipag-ugnayan ng mga user sa mga tao o negosyo sa kanilang paligid.<br/><br/>Pangunahin sa amin ang usability, seguridad, privacy at pananagutang panlipunan. Misyon naming maging nangungunang brand sa mundo sa paglikha ng social at B2C na koneksyon batay sa lapit ng lokasyon.",
+    "siteMap": "Site map",
+    "crossPlatform": "Gumagana sa iba't ibang platform",
+    "registered": "Nakarehistro sa England Blg. 14795812",
+    "privacy": "Patakaran sa Privacy",
+    "terms": "Mga Tuntunin ng Serbisyo"
+  }
+}

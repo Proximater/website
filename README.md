@@ -12,12 +12,14 @@ The page's look comes from the original theme stylesheets in `css/` (Bootstrap 4
 
 ## Languages
 
-English, Traditional Chinese (`zh-Hant`) and Simplified Chinese (`zh-Hans`). All page text lives in one file per language:
+English, Traditional Chinese (`zh-Hant`), Simplified Chinese (`zh-Hans`), Filipino (`fil`) and Thai (`th`): the app's languages. All page text lives in one file per language:
 
 ```
 src/locales/en.json
 src/locales/zh-Hant.json
 src/locales/zh-Hans.json
+src/locales/fil.json
+src/locales/th.json
 ```
 
 Each language has its own page, so you can link to it directly:
@@ -27,10 +29,12 @@ Each language has its own page, so you can link to it directly:
 | `https://proximater.com/` | English (and the default) |
 | `https://proximater.com/zh-hant/` | Traditional Chinese |
 | `https://proximater.com/zh-hans/` | Simplified Chinese |
+| `https://proximater.com/fil/` | Filipino |
+| `https://proximater.com/th/` | Thai |
 
 The build makes the language pages from `index.html`, with the page title, description and link-preview text (`meta` in each JSON file) in that language, so shared links preview in the right language. Every page also tells search engines about the other language versions. The mechanism is in [build/language-pages.js](build/language-pages.js); the site address it uses is `SITE_URL` in [vite.config.ts](vite.config.ts).
 
-A language page always shows its language. The root page uses `?lng=` if present, then the visitor's last choice (remembered in the browser), then the browser's language: zh-TW, zh-HK and zh-MO get Traditional, other Chinese variants Simplified, everything else English. Whatever language is shown, the address moves to that language's page (without reloading), so a copied link keeps the language. The selector is at the top right of the header.
+A language page always shows its language. The root page uses `?lng=` if present, then the visitor's last choice (remembered in the browser), then the browser's language: zh-TW, zh-HK and zh-MO get Traditional, other Chinese variants Simplified and Tagalog (`tl`) Filipino. The site's other languages match directly (th-TH gets Thai, en-GB English), and everything else gets English. Whatever language is shown, the address moves to that language's page (without reloading), so a copied link keeps the language. The selector is at the top right of the header.
 
 - **Edit copy** in the JSON files. Strings can use `<br/>`, `<strong>`, `<em>` and `<red>` (brand red).
 - **Keys are type-checked** against `en.json`: a missing or mistyped key fails `npm run build`.
@@ -58,7 +62,7 @@ const { img } = useImageTranslation();   // src/hooks/useImageTranslation.ts
 
 It follows i18next's current language and fallback, and switches with the language selector. The screenshots, deck slides, social images and store badges are already imported this way. The mechanism is in [build/localized-images.js](build/localized-images.js).
 
-Translated so far: the deck slides, the social images, the Google Play badge and the link-preview image (`public/images/website.zh-Hant.jpg` etc., 1200×630 screenshots of each language's hero; picked per language page by [build/language-pages.js](build/language-pages.js)). The App Store badge and the app screenshots are still English. Apple's localised badges are at [Apple's marketing tools](https://tools.applemarketingtools.com/), and screenshots taken with the app set to 繁體中文 or 简体中文 can be dropped in under the same file names.
+Translated so far: the deck slides, the social images, the Google Play badge and the link-preview image (`public/images/website.zh-Hant.jpg` etc., 1200×630 screenshots of each language's hero; picked per language page by [build/language-pages.js](build/language-pages.js)). All of these are Chinese only so far: Filipino and Thai show the English images. The App Store badge and the app screenshots are still English in every language. Apple's localised badges are at [Apple's marketing tools](https://tools.applemarketingtools.com/), and screenshots taken with the app set to each language can be dropped in under the same file names.
 
 ## Structure
 

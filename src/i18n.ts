@@ -14,6 +14,8 @@ export const LANGUAGES = [
   { code: "en", name: "English", short: "EN" },
   { code: "zh-Hant", name: "繁體中文", short: "繁" },
   { code: "zh-Hans", name: "简体中文", short: "简" },
+  { code: "fil", name: "Filipino", short: "FIL" },
+  { code: "th", name: "ไทย", short: "ไทย" },
 ] as const;
 
 export type LanguageCode = (typeof LANGUAGES)[number]["code"];
@@ -44,9 +46,11 @@ const detector = new LanguageDetector();
 detector.addDetector({ name: "page", lookup: () => pageLanguage() });
 
 /** Browsers report regional codes (zh-TW, zh-CN, en-GB); map Chinese ones to the script we
- *  publish. Anything else is left for i18next to match (en-GB -> en) or fall back to English. */
+ *  publish, and Tagalog (tl, tl-PH) to Filipino. Anything else is left for i18next to match
+ *  (en-GB -> en, th-TH -> th) or fall back to English. */
 function toSiteLanguage(code: string): string {
   const lower = code.toLowerCase();
+  if (/^tl(-|$)/.test(lower)) return "fil";
   if (!lower.startsWith("zh")) return code;
   return /hant|tw|hk|mo/.test(lower) ? "zh-Hant" : "zh-Hans";
 }
