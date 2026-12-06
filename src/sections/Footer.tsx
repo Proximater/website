@@ -63,7 +63,7 @@ export function Footer() {
               <div className="col-md-12">
                 <div className="footer-copyright">
                   <p style={{ marginLeft: 10 }}>
-                    <span>&copy; 2025 Proximater LTD</span>. {t("footer.registered")} |{" "}
+                    <span>&copy; 2026 Proximater LTD</span>. {t("footer.registered")} |{" "}
                     <a href={PRIVACY_POLICY_URL} target="_blank">
                       {t("footer.privacy")}
                     </a>
