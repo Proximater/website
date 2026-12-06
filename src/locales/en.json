@@ -212,7 +212,7 @@
     "responsibility": {
       "question": "How is Proximater being socially responsible?",
       "contentTitle": "Inappropriate content",
-      "contentText": "We do not wish for content to appear on Proximater that may be deemed offensive or inappropriate for minors.<br/><br/>To tackle this from launch we have almighty OpenAI, and AWS AI integrations, which are doing a great job at blocking inappropriate content.",
+      "contentText": "We do not wish for content to appear on Proximater that may be deemed offensive or inappropriate for minors.<br/><br/>To tackle this from launch we have an almighty OpenAI integration, which is doing a great job at blocking inappropriate content.",
       "environmentTitle": "The environment",
       "environmentText": "We are determined to find concrete solutions using the latest technology to support biodiversity and the environment. Proximater will hopefully help with that."
     }

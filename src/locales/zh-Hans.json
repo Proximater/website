@@ -212,7 +212,7 @@
     "responsibility": {
       "question": "Proximater如何承担社会责任？",
       "contentTitle": "不当内容",
-      "contentText": "我们不希望Proximater上出现可能被视为冒犯性或不适合未成年人的内容。<br/><br/>为了从上线之初便解决这个问题，我们集成了强大的OpenAI和AWS AI技术，在拦截不当内容方面表现出色。",
+      "contentText": "我们不希望Proximater上出现可能被视为冒犯性或不适合未成年人的内容。<br/><br/>为了从上线之初便解决这个问题，我们集成了强大的OpenAI人工智能技术，在拦截不当内容方面表现出色。",
       "environmentTitle": "环境保护",
       "environmentText": "我们致力于利用最新技术寻找支持生物多样性和环境保护的具体解决方案。Proximater希望能为此贡献一份力量。"
     }

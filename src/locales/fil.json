@@ -212,7 +212,7 @@
     "responsibility": {
       "question": "Paano nagiging responsable sa lipunan ang Proximater?",
       "contentTitle": "Hindi angkop na nilalaman",
-      "contentText": "Ayaw naming lumabas sa Proximater ang nilalamang maaaring ituring na nakakasakit o hindi angkop para sa mga menor de edad.<br/><br/>Para matugunan ito mula pa sa paglulunsad, gumagamit kami ng makapangyarihang AI mula sa OpenAI at AWS, na mahusay na humaharang sa hindi angkop na nilalaman.",
+      "contentText": "Ayaw naming lumabas sa Proximater ang nilalamang maaaring ituring na nakakasakit o hindi angkop para sa mga menor de edad.<br/><br/>Para matugunan ito mula pa sa paglulunsad, gumagamit kami ng makapangyarihang AI mula sa OpenAI, na mahusay na humaharang sa hindi angkop na nilalaman.",
       "environmentTitle": "Ang kalikasan",
       "environmentText": "Determinado kaming humanap ng kongkretong solusyon gamit ang pinakabagong teknolohiya para suportahan ang biodiversity at ang kalikasan. Sana ay makatulong ang Proximater dito."
     }
