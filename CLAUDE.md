@@ -31,5 +31,7 @@ This repository contains the Proximater marketing website: a single-page React 1
 
 ## Notes
 - .github/workflows/deploy.yml builds and deploys dist/ to GitHub Pages on every push to main. There are no automated tests.
+- The app isn't on Google Play yet, so the Play badge is hidden and the copy mentions only iOS. src/components/StoreBadges.tsx lists what to change when the Play listing is public.
+- The app is free to use, with an optional Pro subscription (unlimited live broadcasts, longer promo banners, every vehicle and skin). Don't claim that everything is free or unlimited.
 - Keep content polished and concise, since this is a marketing site.
 - Be careful with image replacements and ensure they still fit the layout and performance expectations.

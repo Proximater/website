@@ -3,10 +3,17 @@
 // Which version of each badge the page shows is chosen by the imports below:
 //   ./StoreBadgesLive    - the app is in that store: the badge links to the listing
 //   ./StoreBadgesNotLive - the app is out of that store: the same badge, no link
-// The App Store has the app. Google Play doesn't yet: the new developer account has no
-// listing, so the Play link would 404. Switch GooglePlayBadge once the listing is public.
+//
+// Google Play doesn't have the app yet (the new developer account has no listing), so the
+// Play badge is hidden and the copy mentions only iOS. When the Play listing is public:
+//   1. set SHOW_GOOGLE_PLAY to true and import GooglePlayBadge from ./StoreBadgesLive
+//   2. put Android back in the copy, in every language: meta.ogDescription, hero.availability,
+//      features.platforms, reviews.intro, faq.download.answer and footer.platforms, plus
+//      og:description in index.html
 import { AppStoreBadge } from "./StoreBadgesLive";
 import { GooglePlayBadge } from "./StoreBadgesNotLive";
+
+const SHOW_GOOGLE_PLAY = false;
 
 export type BadgeProps = { imgClass?: string; trailingSpace?: boolean };
 
@@ -15,9 +22,13 @@ export type BadgeProps = { imgClass?: string; trailingSpace?: boolean };
 export function StoreBadgesInline() {
   return (
     <div>
-      <AppStoreBadge trailingSpace />
-      {"    "}
-      <GooglePlayBadge />
+      <AppStoreBadge trailingSpace={SHOW_GOOGLE_PLAY} />
+      {SHOW_GOOGLE_PLAY && (
+        <>
+          {"    "}
+          <GooglePlayBadge />
+        </>
+      )}
     </div>
   );
 }
@@ -27,9 +38,13 @@ export function StoreBadgesStacked({ className }: { className: string }) {
   return (
     <div className={className}>
       <AppStoreBadge imgClass="appstore-original" />
-      <br />
-      <br />
-      <GooglePlayBadge imgClass="googleplay-original" />
+      {SHOW_GOOGLE_PLAY && (
+        <>
+          <br />
+          <br />
+          <GooglePlayBadge imgClass="googleplay-original" />
+        </>
+      )}
     </div>
   );
 }

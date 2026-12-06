@@ -7,7 +7,7 @@ import { StoreBadgesStacked } from "../components/StoreBadges";
 import { faCheck } from "../icons";
 
 const PLAN_FEATURES: ParseKeys[] = [
-  "business.plan.unlimited",
+  "business.plan.quickBroadcast",
   "business.plan.promotions",
   "business.plan.audience",
 ];

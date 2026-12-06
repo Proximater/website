@@ -4,7 +4,7 @@
     "description": "Real-time na app sa pagtuklas ng lugar kung saan agad maibo-broadcast ng mga negosyo ang kanilang presensya. Walang mabagal na pag-apruba gaya ng sa Google Maps. Alamin kung ano talaga ang nangyayari sa paligid mo ngayon mismo.",
     "keywords": "real-time na mapa, live na lokasyon, mabilis na pagtuklas, broadcast ng negosyo, lokal na event, kainan sa malapit, bukas ngayon, location app, proximater, live na mapa, real-time na pagtuklas",
     "ogTitle": "Proximater | Nagbabago ang lungsod mo ngayon. Ang mapa mo, hindi.",
-    "ogDescription": "Ang YouTube ng mga location service. I-broadcast ang presensya ng negosyo mo nang real-time habang pinapahirapan ka pa ng Google Maps. Available na ngayon sa iOS at Android."
+    "ogDescription": "Ang YouTube ng mga location service. I-broadcast ang presensya ng negosyo mo nang real-time habang pinapahirapan ka pa ng Google Maps. Available na ngayon sa iOS."
   },
   "preloader": {
     "waitIsOver": "TAPOS NA ANG PAGHIHINTAY"
@@ -40,7 +40,7 @@
     "title": "Narito na,<br/><red>para sa ngayon</red>",
     "subtitle": "Nagbabago ang lungsod mo ngayon.<br/>Ang mapa mo, hindi.",
     "intro": "Buksan ito. Makita agad ang nasa malapit. Mag-navigate papunta roon. Ganoon lang kadali.",
-    "availability": "Gumagana sa iOS at Android. Inilunsad noong Oktubre 2025. Available na ngayon sa <strong>UK, USA, Taiwan, Thailand</strong> at <strong>Pilipinas</strong>",
+    "availability": "Inilunsad noong Oktubre 2025. Available na ngayon sa iOS sa <strong>UK, USA, Canada, Taiwan, Thailand</strong> at <strong>Pilipinas</strong>",
     "video": "Panoorin ang Proximater na tumatakbo sa totoong device..."
   },
   "features": {
@@ -59,7 +59,7 @@
       "text": "Gumawa ng pampubliko o pribadong broadcast na madaling makokonektahan, maibabahagi, o mapupuntahan."
     },
     "realContent": "May mga feature ang Proximater na tumitiyak na totoo at napapanahon ang nilalaman sa platform.",
-    "crossPlatform": "Gumagana sa iba't ibang platform, dito mismo, ngayon mismo, sa iOS at Android"
+    "platforms": "Dito mismo, ngayon mismo, sa iOS"
   },
   "screens": {
     "title": "Ang lakas ng lokasyon, abot-kamay mo",
@@ -123,7 +123,7 @@
       "realTime": "Tuklasin ang nasa paligid mo <red>nang real-time</red>",
       "secure": "Ito ay <strong>ligtas</strong> - sa bawat hakbang, pinoprotektahan ng Proximater ang iyong privacy.",
       "noNoise": "<strong>Walang ingay</strong>  - hindi kami magpapakita ng ads o mang-iistorbo sa iyo.",
-      "free": "Ito ay <strong>libreng gamitin</strong> - libreng gamitin ang lahat ng feature ng Proximater."
+      "free": "Ito ay <strong>libreng gamitin</strong>"
     },
     "keptLive": "Hindi tulad ng ibang location o map app na maaaring may lumang impormasyon, ang nilalaman sa Proximater ay kailangang 'panatilihing live' <strong>ng may-ari.</strong>"
   },
@@ -135,7 +135,7 @@
     "plan": {
       "name": "Mobile App",
       "available": "Available na ngayon sa app store!",
-      "unlimited": "Walang limitasyong libreng broadcast",
+      "quickBroadcast": "Gumawa ng broadcast sa loob ng wala pang isang minuto",
       "promotions": "Mag-alok ng promo sa pagdating",
       "audience": "Maabot ang mas maraming tao sa inyong lugar",
       "price": "Libre"
@@ -149,7 +149,7 @@
   },
   "reviews": {
     "title": "Feedback sa MVP",
-    "intro": "<strong>Noong 2024, dinala namin ang aming MVP sa mga kalye ng London para subukan ito kasama ang mga totoong lokal na negosyo.</strong><br/><br/>Nasa ibaba ang totoong komento ng mga may-ari ng independiyenteng negosyo na sumubok sa Proximater bago ito inilunsad. Iyon ay noon. <strong>Ito ay ngayon.</strong> Inilunsad na ang Proximater at available na sa iOS at Android. Para mas makita ka, mag-download at mag-broadcast ngayon!",
+    "intro": "<strong>Noong 2024, dinala namin ang aming MVP sa mga kalye ng London para subukan ito kasama ang mga totoong lokal na negosyo.</strong><br/><br/>Nasa ibaba ang totoong komento ng mga may-ari ng independiyenteng negosyo na sumubok sa Proximater bago ito inilunsad. Iyon ay noon. <strong>Ito ay ngayon.</strong> Inilunsad na ang Proximater at available na sa iOS. Para mas makita ka, mag-download at mag-broadcast ngayon!",
     "giftShop": {
       "title": "Walang ingay, walang pag-aalinlangan!",
       "quote": "\"May pumunta rito noong isang araw mula sa Nextdoor app. Nag-sign up ako at nag-post, pero nalunod ang post ko sa walang kaugnayang usapan, at pagkatapos noon ay binaha ako ng ingay. Halos wala itong naitulong sa negosyo ko.<br/><br/>Mukhang madaling gamitin ang Proximater, at walang ingay. Susubukan ko ito kapag inilunsad na. Para sa akin, walang pag-aalinlangan.\"",
@@ -203,7 +203,7 @@
     },
     "download": {
       "question": "Paano ko mada-download ang Proximater?",
-      "answer": "Maaari mo nang i-download ang Proximater mula sa Apple App Store at Google Play Store. Makikita ang mga download link sa ibaba ng pahina."
+      "answer": "Maaari mo nang i-download ang Proximater mula sa Apple App Store. Makikita ang download link sa ibaba ng pahina."
     },
     "privacy": {
       "question": "Paano pinoprotektahan ng Proximater ang aking privacy?",
@@ -219,9 +219,9 @@
   },
   "footer": {
     "tagline": "Live na pagtuklas ng lokasyon. Sa wakas.",
-    "about": "Sa pamamagitan ng kumpletong hanay ng mga cross-platform na tool, mas napapadali ng Proximater ang pakikipag-ugnayan ng mga user sa mga tao o negosyo sa kanilang paligid.<br/><br/>Pangunahin sa amin ang usability, seguridad, privacy at pananagutang panlipunan. Misyon naming maging nangungunang brand sa mundo sa paglikha ng social at B2C na koneksyon batay sa lapit ng lokasyon.",
+    "about": "Sa pamamagitan ng kumpletong hanay ng mga tool, mas napapadali ng Proximater ang pakikipag-ugnayan ng mga user sa mga tao o negosyo sa kanilang paligid.<br/><br/>Pangunahin sa amin ang usability, seguridad, privacy at pananagutang panlipunan. Misyon naming maging nangungunang brand sa mundo sa paglikha ng social at B2C na koneksyon batay sa lapit ng lokasyon.",
     "siteMap": "Site map",
-    "crossPlatform": "Gumagana sa iba't ibang platform",
+    "platforms": "Available na sa iOS",
     "registered": "Nakarehistro sa England Blg. 14795812",
     "privacy": "Patakaran sa Privacy",
     "terms": "Mga Tuntunin ng Serbisyo"

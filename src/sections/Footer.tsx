@@ -53,7 +53,7 @@ export function Footer() {
           <div className="col-md-4 col-lg-3">
             <div className="footer-stores-badge text-right m-bottom-40">
               <p>
-                <strong>{t("footer.crossPlatform")}</strong>
+                <strong>{t("footer.platforms")}</strong>
               </p>
               <StoreBadgesStacked className="stores-badge" />
             </div>

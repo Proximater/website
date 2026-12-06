@@ -89,7 +89,7 @@ export function Features() {
               {t("features.realContent")}
               <br />
               <br />
-              <strong>{t("features.crossPlatform")}</strong>
+              <strong>{t("features.platforms")}</strong>
             </p>
           </div>
         </div>

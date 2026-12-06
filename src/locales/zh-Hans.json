@@ -4,7 +4,7 @@
     "description": "实时位置探索应用程序，让商家即刻广播自己的存在。无需像Google地图般繁琐审批。立即找出你周围正在发生的事。",
     "keywords": "实时地图, 实时位置, 实时探索, 商家广播, 本地活动, 附近餐厅, 现在开放, 位置应用程序, proximater, 实时地图, 实时探索",
     "ogTitle": "Proximater | 你的城市正在改变。你的地图还没有。",
-    "ogDescription": "位置服务界的YouTube。当Google地图还在让你大费周章时，你已能实时广播商家的所在。现已在iOS和Android上线。"
+    "ogDescription": "位置服务界的YouTube。当Google地图还在让你大费周章时，你已能实时广播商家的所在。现已在iOS上线。"
   },
   "preloader": {
     "waitIsOver": "等待结束了"
@@ -40,7 +40,7 @@
     "title": "它来了，<br/><red>为了当下</red>",
     "subtitle": "你的城市正在改变。<br/>你的地图还没有。",
     "intro": "打开它。立即查看附近的一切。导航前往。就这么简单。",
-    "availability": "iOS和Android跨平台支持。2025年10月正式上线。目前已在<strong>英国、美国、台湾、泰国</strong>及<strong>菲律宾</strong>上线",
+    "availability": "2025年10月正式上线。iOS版现已在<strong>英国、美国、加拿大、台湾、泰国</strong>及<strong>菲律宾</strong>上线",
     "video": "观看Proximater在真实设备上的运作…"
   },
   "features": {
@@ -59,7 +59,7 @@
       "text": "轻松创建公开或私人广播，并可连接、分享或导航前往。"
     },
     "realContent": "Proximater具备确保平台内容真实且实时更新的功能。",
-    "crossPlatform": "跨平台支持，现已在iOS及Android上线"
+    "platforms": "就在此时此地，现已在iOS上线"
   },
   "screens": {
     "title": "强大的位置功能，尽在掌握",
@@ -123,7 +123,7 @@
       "realTime": "以\u00a0<red>实时</red>方式探索你周围的一切",
       "secure": "它\u00a0<strong>安全可靠</strong>\u00a0——每一步Proximater都在保护你的隐私。",
       "noNoise": "<strong>无广告干扰</strong>\u00a0——我们不支持广告，也不会打扰你。",
-      "free": "它\u00a0<strong>完全免费</strong>\u00a0——Proximater所有功能均免费使用。"
+      "free": "<strong>免费使用</strong>"
     },
     "keptLive": "与其他可能含有过时信息的位置或地图应用程序不同，Proximater上的内容必须由<strong>拥有者持续维护以保持实时性。</strong>"
   },
@@ -135,7 +135,7 @@
     "plan": {
       "name": "移动应用",
       "available": "现已在应用程序商店上线！",
-      "unlimited": "无限次免费广播",
+      "quickBroadcast": "不到一分钟即可创建广播",
       "promotions": "提供到达促销优惠",
       "audience": "触及更广泛的本地受众",
       "price": "免费"
@@ -149,7 +149,7 @@
   },
   "reviews": {
     "title": "MVP用户反馈",
-    "intro": "<strong>2024年，我们带着最小可行产品走上伦敦街头，与真实的本地商家进行测试。</strong><br/><br/>以下是独立商家主在上市前试用Proximater后的真实评语。那是过去的事了。<strong>这是现在。</strong> Proximater已正式上线，并可在iOS和Android上使用。立即下载并广播，提升你的曝光度！",
+    "intro": "<strong>2024年，我们带着最小可行产品走上伦敦街头，与真实的本地商家进行测试。</strong><br/><br/>以下是独立商家主在上市前试用Proximater后的真实评语。那是过去的事了。<strong>这是现在。</strong> Proximater已正式上线，并可在iOS上使用。立即下载并广播，提升你的曝光度！",
     "giftShop": {
       "title": "无广告干扰，毫无疑问！",
       "quote": "「前几天有人来推广Nextdoor应用程序。我注册并发帖，但我的帖子很快淹没在无关的聊天中，之后又被大量信息轰炸，对我的业务几乎没有帮助。<br/><br/>Proximater看起来简单易用，又没有那些杂音。上线后我一定会试试，对我来说根本不需要多想。」",
@@ -203,7 +203,7 @@
     },
     "download": {
       "question": "如何下载Proximater？",
-      "answer": "Proximater现已可从Apple App Store和Google Play Store下载，请在页面底部找到下载链接。"
+      "answer": "Proximater现已可从Apple App Store下载，请在页面底部找到下载链接。"
     },
     "privacy": {
       "question": "Proximater如何保护我的隐私？",
@@ -219,9 +219,9 @@
   },
   "footer": {
     "tagline": "实时位置探索。终于实现。",
-    "about": "凭借全面的跨平台工具套件，Proximater让用户能更轻松地与周围的人或商家互动。<br/><br/>我们以易用性、安全性、隐私保护和社会责任为首要议程，致力于成为全球领先的品牌，通过邻近性促成社交及B2C连接。",
+    "about": "凭借全面的工具套件，Proximater让用户能更轻松地与周围的人或商家互动。<br/><br/>我们以易用性、安全性、隐私保护和社会责任为首要议程，致力于成为全球领先的品牌，通过邻近性促成社交及B2C连接。",
     "siteMap": "网站地图",
-    "crossPlatform": "跨平台支持",
+    "platforms": "现已在iOS上线",
     "registered": "英格兰注册号 14795812",
     "privacy": "隐私政策",
     "terms": "服务条款"
