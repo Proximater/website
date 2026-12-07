@@ -1,19 +1,24 @@
 // Optimises the images in the built site (dist/) and rewrites references to them.
 //
 // - Opaque PNG/JPEG (screenshots, photos, slides) -> WebP, scaled down to fit maxWidth x maxHeight.
-// - PNGs with real transparency (logos, badges, phone mock-ups) keep their format and pixels;
-//   they are only recompressed losslessly, and only if the result is pixel-identical.
-// - Images used for link previews (og:image, twitter:image) are left untouched.
+// - PNGs with real transparency -> WebP with the same pixel size and an exact alpha channel.
+//   Pictures (the phone mock-ups, with screenshots inside) are compressed lossily, which makes
+//   them several times smaller; flat graphics (logos, badges, backgrounds) stay pixel-identical.
+// - Images used for link previews (og:image, twitter:image) and icons (<link rel="…icon">) are
+//   left untouched: not every crawler reads WebP, and iOS wants PNG home-screen icons.
 import fs from "node:fs";
 import path from "node:path";
 import sharp from "sharp";
 import { findRefs, listFiles, resolveRef } from "./asset-refs.js";
 
 export const IMAGE_DEFAULTS = {
-  quality: 85, // WebP quality for opaque images
+  quality: 85, // WebP quality for opaque images and for transparent pictures
   maxWidth: 2560, // enough for a full-width retina banner
   maxHeight: 2000, // enough for a tall phone screenshot on a retina screen
   minSavings: 0.1, // keep the original unless WebP is at least 10% smaller
+  // A transparent image is treated as a picture (lossy) when its lossless WebP is at least this
+  // big and its lossy WebP is under half that size; graphics compress well losslessly anyway.
+  pictureMinBytes: 32 * 1024,
   exclude: [], // site-relative paths or RegExps to leave untouched
 };
 
@@ -39,31 +44,25 @@ export async function optimizeImages(outDir, options = {}) {
   const opts = { ...IMAGE_DEFAULTS, ...rest };
   const files = listFiles(outDir);
   const texts = files.filter((f) => /\.(html|css|js)$/i.test(f));
-  const previewImages = findPreviewImages(outDir, texts, files);
+  const keepFormat = findKeepFormatImages(outDir, texts, files);
   const taken = new Set(files);
   const renames = new Map();
   const report = [];
 
   for (const file of files.filter((f) => /\.(png|jpe?g)$/i.test(f))) {
     const excluded = opts.exclude.some((e) => (e instanceof RegExp ? e.test(file) : e === file));
-    if (excluded || previewImages.has(file)) continue;
+    if (excluded || keepFormat.has(file)) continue;
 
     const abs = path.join(outDir, file);
     const input = fs.readFileSync(abs);
-    const transparent = await isTransparent(input);
-    let output = null;
-    let target = file;
-    if (transparent) {
-      if (/\.png$/i.test(file)) output = await losslessPng(input);
-    } else {
-      target = file.replace(/\.(png|jpe?g)$/i, ".webp");
-      if (taken.has(target)) {
-        logger.warn(`  images: skipped ${file}, ${target} already exists`);
-        continue;
-      }
-      output = await toWebp(input, opts);
+    const target = file.replace(/\.(png|jpe?g)$/i, ".webp");
+    if (taken.has(target)) {
+      logger.warn(`  images: skipped ${file}, ${target} already exists`);
+      continue;
     }
-    if (!output) continue;
+    const result = (await isTransparent(input)) ? await transparentToWebp(input, opts) : await toWebp(input, opts);
+    if (!result) continue;
+    const { output, how } = result;
 
     fs.writeFileSync(path.join(outDir, target), output);
     if (target !== file) {
@@ -71,7 +70,7 @@ export async function optimizeImages(outDir, options = {}) {
       taken.add(target);
       renames.set(file, target);
     }
-    report.push({ file, target, before: input.length, after: output.length });
+    report.push({ file, target, how, before: input.length, after: output.length });
   }
 
   rewriteRefs(outDir, texts, renames);
@@ -85,15 +84,17 @@ async function isTransparent(input) {
   return channels[channels.length - 1].min < 255;
 }
 
-async function losslessPng(input) {
-  const output = await sharp(input)
-    .keepIccProfile()
-    .png({ compressionLevel: 9, adaptiveFiltering: true, palette: false })
-    .toBuffer();
-  if (output.length >= input.length) return null;
-  const pixels = (buf) => sharp(buf).ensureAlpha().raw().toBuffer();
-  const [a, b] = await Promise.all([pixels(input), pixels(output)]);
-  return a.equals(b) ? output : null;
+// Transparent images keep their size and their alpha channel exactly (lossless alpha).
+async function transparentToWebp(input, opts) {
+  const image = sharp(input).keepIccProfile();
+  const [lossless, lossy] = await Promise.all([
+    image.clone().webp({ lossless: true, effort: 6 }).toBuffer(),
+    image.clone().webp({ quality: opts.quality, alphaQuality: 100, effort: 6, smartSubsample: true }).toBuffer(),
+  ]);
+  const picture = lossless.length >= opts.pictureMinBytes && lossy.length < lossless.length / 2;
+  const output = picture ? lossy : lossless;
+  if (output.length > input.length * (1 - opts.minSavings)) return null;
+  return { output, how: picture ? "lossy, transparent" : "lossless" };
 }
 
 async function toWebp(input, opts) {
@@ -104,11 +105,12 @@ async function toWebp(input, opts) {
     .keepIccProfile()
     .webp({ quality: opts.quality, effort: 6, smartSubsample: true })
     .toBuffer();
-  return output.length <= input.length * (1 - opts.minSavings) ? output : null;
+  return output.length <= input.length * (1 - opts.minSavings) ? { output, how: "lossy" } : null;
 }
 
-// Crawlers don't all accept WebP, so og:image / twitter:image files keep their format.
-function findPreviewImages(outDir, texts, files) {
+// Crawlers don't all accept WebP, so og:image / twitter:image files keep their format. So do
+// icons (<link rel="icon">, rel="apple-touch-icon" and the like): iOS wants PNG home-screen icons.
+function findKeepFormatImages(outDir, texts, files) {
   const found = new Set();
   const fullAddressPaths = [];
   for (const file of texts.filter((f) => f.endsWith(".html"))) {
@@ -119,6 +121,11 @@ function findPreviewImages(outDir, texts, files) {
       if (!content) continue;
       if (/^[a-z]+:|^\/\//i.test(content)) fullAddressPaths.push(decodeURIComponent(new URL(content, "https://x").pathname));
       else found.add(resolveRef(content, file));
+    }
+    for (const [tag] of html.matchAll(/<link\b[^>]*>/gi)) {
+      if (!/\brel\s*=\s*["'][^"']*icon/i.test(tag)) continue;
+      const href = /href\s*=\s*["']([^"']+)["']/i.exec(tag)?.[1];
+      if (href && !/^[a-z]+:|^\/\//i.test(href)) found.add(resolveRef(href, file));
     }
   }
   // A full address (https://site/images/website.jpg, as build/language-pages.js writes) is the
@@ -146,8 +153,7 @@ function rewriteRefs(outDir, texts, renames) {
 function logReport(report, logger) {
   const kb = (n) => `${Math.round(n / 1024)} kB`;
   for (const r of report) {
-    const what = r.target === r.file ? "lossless" : `-> ${path.posix.basename(r.target)}`;
-    logger.info(`  images: ${r.file} ${what}  ${kb(r.before)} -> ${kb(r.after)}`);
+    logger.info(`  images: ${r.file} -> ${path.posix.basename(r.target)} (${r.how})  ${kb(r.before)} -> ${kb(r.after)}`);
   }
   const before = report.reduce((n, r) => n + r.before, 0);
   const after = report.reduce((n, r) => n + r.after, 0);

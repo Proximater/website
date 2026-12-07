@@ -101,8 +101,8 @@ The build output in `dist/` is plain static files with relative paths, so it can
 Add images at full quality and import them in the component that uses them (`import pic from "../../images/foo.png"`). CSS references (`url(../images/foo.png)`) work too. The build optimises them in `dist/` and rewrites the references:
 
 - **Photos and screenshots** (anything without transparency) become WebP at quality 85, scaled down to fit 2560×2000 px. A file is only replaced if WebP is at least 10% smaller.
-- **PNGs with transparency** (logos, badges, phone mock-ups) stay PNG with identical pixels; they are only recompressed losslessly.
-- **Link-preview images** (`og:image`, `twitter:image`) are left untouched, since not every crawler accepts WebP.
+- **PNGs with transparency** become WebP at the same size, with the transparency kept exactly. Pictures (the phone mock-ups, which have screenshots inside) are compressed at quality 85, which makes them several times smaller; flat graphics (logos, badges, backgrounds) keep identical pixels. An image counts as a picture when its lossless WebP is at least 32 kB and lossy WebP is under half that.
+- **Link-preview images** (`og:image`, `twitter:image`) and **icons** (`<link rel="icon">`, `apple-touch-icon`) are left untouched, since not every crawler accepts WebP and iOS wants PNG home-screen icons.
 
 The settings are in `vite.config.ts`; `exclude` there leaves specific files untouched. The build log lists every image with its before/after size.
 
