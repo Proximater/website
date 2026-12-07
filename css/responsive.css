@@ -2257,7 +2257,7 @@
   .info-icon {
     height: 54px;
     content: "";
-    background: url("https://icongr.am/octicons/info.svg?size=80&color=ffffff");
+    background: url("../images/icons/info-ffffff.svg");
     background-size: cover;
     position: absolute;
     width: 25px;
@@ -2267,7 +2267,7 @@
   .play-icon {
     height: 54px;
     content: "";
-    background: url("https://icongr.am/octicons/play.svg?size=80&color=ffffff");
+    background: url("../images/icons/play-ffffff.svg");
     background-size: cover;
     position: absolute;
     width: 25px;
@@ -3479,7 +3479,7 @@
   .info-icon {
     height: 54px;
     content: "";
-    background: url("https://icongr.am/octicons/info.svg?size=80&color=ffffff");
+    background: url("../images/icons/info-ffffff.svg");
     background-size: cover;
     position: absolute;
     width: 25px;
@@ -3489,7 +3489,7 @@
   .play-icon {
     height: 54px;
     content: "";
-    background: url("https://icongr.am/octicons/play.svg?size=80&color=ffffff");
+    background: url("../images/icons/play-ffffff.svg");
     background-size: cover;
     position: absolute;
     width: 25px;

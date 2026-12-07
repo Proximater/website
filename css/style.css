@@ -1049,7 +1049,7 @@ a.store:last-child {
 .info-icon {
   height: 54px;
   content: "";
-  background: url("https://icongr.am/octicons/info.svg?size=80&color=888888");
+  background: url("../images/icons/info-888888.svg");
   background-size: cover;
   position: absolute;
   width: 25px;
@@ -1059,7 +1059,7 @@ a.store:last-child {
 .play-icon {
   height: 54px;
   content: "";
-  background: url("https://icongr.am/octicons/play.svg?size=80&color=cc0033");
+  background: url("../images/icons/play-cc0033.svg");
   background-size: cover;
   position: absolute;
   width: 25px;

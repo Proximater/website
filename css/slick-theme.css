@@ -85,7 +85,7 @@
 .slick-prev:before {
   /* content: "←"; */
   content: "";
-  background: url("https://icongr.am/octicons/chevron-left.svg?size=80&color=ffffff");
+  background: url("../images/icons/chevron-left-ffffff.svg");
   background-size: cover;
   position: absolute;
   width: 30px;
@@ -95,7 +95,7 @@
 [dir="rtl"] .slick-prev:before {
   /* content: '→'; */
   content: "";
-  background: url("https://icongr.am/octicons/chevron-right.svg?size=80&color=ffffff");
+  background: url("../images/icons/chevron-right-ffffff.svg");
   background-size: cover;
   position: absolute;
   width: 30px;
@@ -113,7 +113,7 @@
 .slick-next:before {
   /* content: '→'; */
   content: "";
-  background: url("https://icongr.am/octicons/chevron-right.svg?size=80&color=ffffff");
+  background: url("../images/icons/chevron-right-ffffff.svg");
   background-size: cover;
   position: absolute;
   width: 30px;
@@ -122,7 +122,7 @@
 }
 [dir="rtl"] .slick-next:before {
   /* content: "←"; */
-  background: url("https://icongr.am/octicons/chevron-left.svg?size=80&color=ffffff");
+  background: url("../images/icons/chevron-left-ffffff.svg");
   background-size: cover;
   position: absolute;
   width: 30px;
