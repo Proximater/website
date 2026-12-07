@@ -40,7 +40,7 @@
     "title": "它來了，<br/><red>為了當下</red>",
     "subtitle": "你的城市正在改變。<br/>你的地圖還沒有。",
     "intro": "開啟它。立即查看附近的一切。導航前往。就這麼簡單。",
-    "availability": "2025年10月正式上線。iOS版現已在<strong>英國、美國、加拿大、台灣、泰國</strong>及<strong>菲律賓</strong>上線",
+    "forBusiness": "<strong>經營生意？</strong>不到一分鐘即可開始廣播，讓附近的人此刻就能看到你。",
     "video": "觀看Proximater在真實裝置上的運作…"
   },
   "features": {
@@ -204,6 +204,10 @@
     "download": {
       "question": "如何下載Proximater？",
       "answer": "Proximater現已可從Apple App Store下載，請在頁面底部找到下載連結。"
+    },
+    "availability": {
+      "question": "我所在的地區可以使用Proximater嗎？",
+      "answer": "Proximater已在英國、美國、加拿大、台灣、泰國及菲律賓的App Store上架。"
     },
     "privacy": {
       "question": "Proximater如何保護我的隱私？",

@@ -40,7 +40,7 @@
     "title": "Narito na,<br/><red>para sa ngayon</red>",
     "subtitle": "Nagbabago ang lungsod mo ngayon.<br/>Ang mapa mo, hindi.",
     "intro": "Buksan ito. Makita agad ang nasa malapit. Mag-navigate papunta roon. Ganoon lang kadali.",
-    "availability": "Inilunsad noong Oktubre 2025. Available na ngayon sa iOS sa <strong>UK, USA, Canada, Taiwan, Thailand</strong> at <strong>Pilipinas</strong>",
+    "forBusiness": "<strong>May negosyo ka?</strong> Mag-live sa loob ng wala pang isang minuto, at makita ng mga tao sa malapit ngayon mismo.",
     "video": "Panoorin ang Proximater na tumatakbo sa totoong device..."
   },
   "features": {
@@ -204,6 +204,10 @@
     "download": {
       "question": "Paano ko mada-download ang Proximater?",
       "answer": "Maaari mo nang i-download ang Proximater mula sa Apple App Store. Makikita ang download link sa ibaba ng pahina."
+    },
+    "availability": {
+      "question": "Available ba ang Proximater kung nasaan ako?",
+      "answer": "Nasa App Store ang Proximater sa UK, USA, Canada, Taiwan, Thailand at Pilipinas."
     },
     "privacy": {
       "question": "Paano pinoprotektahan ng Proximater ang aking privacy?",

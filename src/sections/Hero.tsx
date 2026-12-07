@@ -54,7 +54,7 @@ export function Hero() {
                 <StoreBadgesInline />
                 <p style={{ fontWeight: 300 }}>
                   <br />
-                  <RichText k="hero.availability" />
+                  <RichText k="hero.forBusiness" />
                 </p>
               </Animated>
               {/* Video link: hidden on the old page too; remove display:none to show it. */}

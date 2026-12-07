@@ -39,6 +39,10 @@ export function Faqs() {
                 <h5 className="h5-sm">{t("faq.download.question")}</h5>
                 <p>{t("faq.download.answer")}</p>
               </Animated>
+              <Animated className="question" animation="fadeInUp" delay={450}>
+                <h5 className="h5-sm">{t("faq.availability.question")}</h5>
+                <p>{t("faq.availability.answer")}</p>
+              </Animated>
               <Animated className="question" animation="fadeInUp" delay={600}>
                 <h5 className="h5-sm">{t("faq.privacy.question")}</h5>
                 <p>{t("faq.privacy.answer")}</p>

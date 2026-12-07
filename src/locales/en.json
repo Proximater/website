@@ -40,7 +40,7 @@
     "title": "It's here,<br/><red>for the now</red>",
     "subtitle": "Your city is changing right now.<br/>Your map isn't.",
     "intro": "Open it. See what's nearby instantly. Navigate there. That simple.",
-    "availability": "Launched October 2025. Available now on iOS in <strong>UK, USA, Canada, Taiwan, Thailand</strong> and <strong>Philippines</strong>",
+    "forBusiness": "<strong>Running a business?</strong> Go live in under a minute, and be seen by people nearby right now.",
     "video": "Watch Proximater running on a real device..."
   },
   "features": {
@@ -204,6 +204,10 @@
     "download": {
       "question": "How can I download Proximater?",
       "answer": "Proximater is available to download now from the Apple App Store. Find the download link at the bottom of the page."
+    },
+    "availability": {
+      "question": "Is Proximater available where I am?",
+      "answer": "Proximater is on the App Store in the UK, USA, Canada, Taiwan, Thailand and the Philippines."
     },
     "privacy": {
       "question": "How does Proximater protect my privacy?",
